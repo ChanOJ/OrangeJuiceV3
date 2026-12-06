@@ -8,7 +8,7 @@ version, served by the in-house engines id3 (classic ASP) and id3x (ASP.NET) ove
 Published as a **100 % static, read-only archive** on bunny.net at the hostname of
 [`site.json`](site.json) (`orangejuicev3.sauthier.family`), like
 [OrangeJuice97](../OrangeJuice97), [OrangeJuice98](../OrangeJuice98) and
-[OrangeJuice2k](../OrangeJuice2k) (the era before 2000-11-20). The engine is not ported nor
+[OrangeJuice99](../OrangeJuice99) (the era before 2000-11-20). The engine is not ported nor
 published: a Python renderer pre-renders the `$$MACRO$$` templates of the skins over a SQLite
 extraction of the database.
 
@@ -32,7 +32,7 @@ extraction of the database.
 | `scripts/oj.js` | Source of `site/js/oj.js`: skin chooser, client-side search |
 | `scripts/verify_build.py`, `scripts/check_excludes.py` | Checks of `site/` (see below) |
 | `scripts/mdf/` | Pure-Python reader of SQL Server 2000 `.MDF` files and the MDF to SQLite extractor |
-| `infra/`, `scripts/deploy.py`, `scripts/publish.sh`, `scripts/smoke_test.py`, `scripts/bootstrap.sh` | Hosting, as OrangeJuice2k |
+| `infra/`, `scripts/deploy.py`, `scripts/publish.sh`, `scripts/smoke_test.py`, `scripts/bootstrap.sh` | Hosting, as OrangeJuice99 |
 | `private/` | Notes and Wayback captures, **git-ignored** |
 
 Inputs are read from the shared raw store of the id3/id3x sites, `~/Code/id3x/raw` (one setting:
@@ -60,7 +60,7 @@ python3 -I scripts/check_excludes.py
 Local preview (the `site` entry of `.claude/launch.json`):
 
 ```bash
-python3 -m http.server 3417 --directory site
+python3 -m http.server 3417 --bind 0.0.0.0 --directory site
 ```
 
 ## Hosting (bunny.net, `infra/main.tf`)

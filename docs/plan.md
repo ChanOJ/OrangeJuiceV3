@@ -42,7 +42,7 @@ images and the user media the pages reference.
   | `scene.org`, `offline` | another site (Scene.org), a Nectarine notice | not Orange Juice |
   | `ojold` | OrangeJuice97 | already published |
 
-## 2. Decisions (same as OrangeJuice2k unless noted)
+## 2. Decisions (same as OrangeJuice99 unless noted)
 
 - **Crawl, not a page list**: the build starts at `/index.htm` and follows every internal link of
   every rendered page, resolving it as IIS + id3x did (last path element = template, the others
