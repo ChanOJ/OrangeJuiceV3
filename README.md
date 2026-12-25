@@ -57,7 +57,7 @@ python3 -I scripts/verify_build.py
 python3 -I scripts/check_excludes.py
 ```
 
-Local preview (the `site` entry of `.claude/launch.json`):
+Local preview:
 
 ```bash
 python3 -m http.server 3417 --bind 0.0.0.0 --directory site
